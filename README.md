@@ -1,69 +1,40 @@
 <h1 align="center">Hi👋 I'm Mohamed Khaled</h1>
+<h3 align="center">IT Specialist | Infrastructure, Networking & Systems</h3>
 
-###
+## About Me
 
-<h2 align="left">About Me</h2>
+I'm an Electronics and Communication Engineering graduate from Alexandria University, currently working as an IT Specialist at DarAlorouba Hospital. I work with user support, Windows Server, networking, virtualization and backup, and I'm developing my skills in DevOps tools.
 
-###
+## 🛠️ Tech Stack
 
-<p align="left">I graduated from Faculty of Engineering, Communication and Electronic Department, I currently working in IT Field, I am working on developing my skills in FrontEnd development and building web applications with React.js, and Next.js, I am strongly interested in learning new technologies and implementing them in my projects. I'm a self-motivated,disciplined and hardworking individual who is always ready to learn new things and work in a team.</p>
+| Area | Tools |
+|---|---|
+| Networking | Cisco Switching & WLAN, VLANs, DHCP, FortiGate, GNS3, Packet Tracer |
+| Systems | Windows Server 2022, Active Directory, Linux |
+| Virtualization & Backup | VMware ESXi, VMware Workstation, Veeam |
+| DevOps & Monitoring | Docker, Kubernetes, Jenkins, Prometheus, Grafana, Git |
 
-###
+## 📂 Projects
 
-<h2 align="left">🛠️ Tech Stack</h2>
+- [Docker Labs](https://github.com/mohamd-khaled/Docker_Work): NGINX web server and custom Dockerfiles, with images on [Docker Hub](https://hub.docker.com/u/mokhaled13).
+- [Network Labs](https://github.com/mohamd-khaled/Network-Labs): CCNA lab exercises.
+- Network Rack: assembled a rack, installed the switch and patch panel, punched down the cables and configured the switch.
 
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-</div>
-
-###
-
-<h2 align="left">🤝 Connect with Me</h2>
-
-###
+## 🤝 Connect with Me
 
 <div align="left">
   <a href="https://www.linkedin.com/in/mkhaled2001/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo" />
   </a>
-  <a href="muhamed.khaled.2024@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
+  <a href="mailto:muhamed.khaled.2024@gmail.com">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo" />
   </a>
 </div>
 
-###
-
-<h2 align="left">📊 GitHub Stats</h2>
-
-###
-
-<!-- <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mohamd-khaled&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mohamd-khaled&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div> -->
-
-###
+## 📊 Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohamd-khaled/mohamd-khaled/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mohamd-khaled/mohamd-khaled/output/pacman-contribution-graph.svg">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/mohamd-khaled/mohamd-khaled/output/pacman-contribution-graph.svg">
 </picture>
-
-###
